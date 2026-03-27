@@ -6,8 +6,8 @@ import {
   Percent, Hash, Info, ChevronDown, Check,
   CreditCard, Calendar, Clock
 } from 'lucide-react';
-import { Invoice, InvoiceItem, Product, Customer } from '../types';
-import { PRODUCT_VARIATIONS, VariationSet } from '../utils/variations';
+import { type Invoice, type InvoiceItem, type Product, type Customer } from '../types';
+import { PRODUCT_VARIATIONS, type VariationSet } from '../utils/variations';
 import * as XLSX from 'xlsx';
 
 const Invoices: React.FC = () => {
@@ -284,7 +284,7 @@ const Invoices: React.FC = () => {
                   {/* Customer Selection */}
                   <div className="space-y-4">
                     <h3 className="text-sm font-bold text-primary uppercase tracking-widest flex items-center">
-                      <Users className="w-4 h-4 mr-2" />
+                      <UserPlus className="w-4 h-4 mr-2" />
                       Customer Details
                     </h3>
                     <div className="relative group">
@@ -314,14 +314,6 @@ const Invoices: React.FC = () => {
                         </button>
                       ))}
                     </div>
-                    <button
-                      type="button"
-                      onClick={handleAddCustomer}
-                      className="w-full flex items-center justify-center space-x-2 py-3 px-4 rounded-2xl bg-secondary/50 border border-white/10 text-xs font-bold hover:bg-secondary transition-colors"
-                    >
-                      <UserPlus className="w-4 h-4" />
-                      <span>Add New Customer</span>
-                    </button>
                   </div>
 
                   {/* Variation Settings */}

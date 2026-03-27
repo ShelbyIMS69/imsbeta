@@ -7,7 +7,7 @@ import {
   Clock, Hash, User
 } from 'lucide-react';
 import * as XLSX from 'xlsx';
-import { Invoice } from '../types';
+import { type Invoice } from '../types';
 
 const Sales: React.FC = () => {
   const { invoices } = useStore();

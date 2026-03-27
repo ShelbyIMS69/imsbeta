@@ -1,6 +1,6 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import { User, Product, Customer, Invoice, SerialNumberRecord, Settings, Role } from '../types';
+import { type User, type Product, type Customer, type Invoice, type SerialNumberRecord, type Settings, type Role } from '../types';
 
 interface IMSState {
   currentUser: User | null;

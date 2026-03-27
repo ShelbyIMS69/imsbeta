@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useStore } from '../store/useStore';
 import { Plus, Edit2, Trash2, PackagePlus, Search, Filter, X } from 'lucide-react';
-import { Product } from '../types';
+import { type Product } from '../types';
 
 const Products: React.FC = () => {
   const { products, addProduct, updateProduct, deleteProduct, addStock } = useStore();
